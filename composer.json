@@ -1,0 +1,21 @@
+{
+    "name": "jawadahmed91/laravel-nested-data-access",
+    "description": "Read nested integration data with Laravel data helpers",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "classmap": [
+            "ShipmentStatuses.php"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit --bootstrap vendor/autoload.php ShipmentStatusesTest.php"
+    }
+}
